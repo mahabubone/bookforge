@@ -2,6 +2,19 @@
 
 Write books as plain Markdown in git; build them into print-ready PDF, web HTML, EPUB, and DOCX with a TypeScript pipeline around Pandoc.
 
+## Install as an AI skill
+
+The complete workflow (scaffolding, conventions, gotchas, verification) ships as a skill for Claude Code / opencode:
+
+```bash
+git clone https://github.com/mahabubone/bookforge
+mkdir -p ~/.claude/skills                    # Claude Code
+cp -r bookforge/skill/bookforge ~/.claude/skills/
+# or for opencode: .opencode/skills/bookforge/ inside any project
+```
+
+Then use the bookforge skill when writing books, scaffolding new books, or troubleshooting builds. The repo itself doubles as the reference template.
+
 ## Quick start
 
 ```bash
