@@ -1,0 +1,10 @@
+id: novel
+title: The Cartographer's Shadow
+subtitle: A Novel of Maps and Memory
+author: A. N. Author
+lang: en
+date: 2026
+description: A working novel template — parts, chapters, epigraphs, scene breaks, dialogue.
+division: part
+tocDepth: 0
+formats: [html, pdf, epub, docx]

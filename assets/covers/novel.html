@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: 1000px 1500px; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 100%; height: 100%; }
+  body {
+    background: #1f2937;
+    color: #f3ede2;
+    font-family: "Source Serif 4", Georgia, serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .frame {
+    position: absolute;
+    inset: 42px;
+    border: 1px solid #c9a26d;
+    opacity: 0.75;
+  }
+  .inner {
+    text-align: center;
+    padding: 0 90px;
+  }
+  .kicker {
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 20px;
+    letter-spacing: 0.6em;
+    text-transform: uppercase;
+    color: #c9a26d;
+    margin-bottom: 56px;
+  }
+  .title {
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: 0.02em;
+    margin-bottom: 34px;
+  }
+  .subtitle {
+    font-style: italic;
+    font-size: 22px;
+    color: #b9c2cd;
+    margin-bottom: 56px;
+  }
+  .rule {
+    width: 64px;
+    border-top: 2px solid #c9a26d;
+    margin: 0 auto 56px auto;
+  }
+  .author {
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 22px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: #d8d3c8;
+  }
+  .bottom {
+    position: absolute;
+    bottom: 64px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: #7d8896;
+  }
+</style>
+</head>
+<body>
+  <div class="frame"></div>
+  <div class="inner">
+    <div class="kicker">A Novel</div>
+    <div class="title">The Cartographer's Shadow</div>
+    <div class="subtitle">A Novel of Maps and Memory</div>
+    <div class="rule"></div>
+    <div class="author">A. N. Author</div>
+  </div>
+  <div class="bottom">Bookforge Press</div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "bookforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Git-friendly book authoring pipeline: markdown source -> pandoc -> HTML/PDF/EPUB/DOCX",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsx src/build.ts --all",
+    "novel": "tsx src/build.ts --book novel",
+    "technical": "tsx src/build.ts --book technical",
+    "bangla-novel": "tsx src/build.ts --book bangla-novel",
+    "git-bangla": "tsx src/build.ts --book git-bangla",
+    "clean": "node --eval \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "yaml": "^2.7.0"
+  }
+}

@@ -1,0 +1,13 @@
+id: technical
+title: Building Books with Markdown and Pandoc
+subtitle: A Git-Friendly Authoring Pipeline
+author: A. N. Author
+lang: en
+date: 2026
+description: A working technical handbook template — code, callouts, glossary, cross-references.
+division: chapter
+numberSections: true
+tocDepth: 2
+highlightStyle: tango
+epubChapterLevel: 1
+formats: [html, pdf, epub, docx]

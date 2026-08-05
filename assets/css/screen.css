@@ -1,0 +1,27 @@
+body {
+  background: var(--paper);
+  max-width: 34em;
+  margin: 0 auto;
+  padding: 3em 1.6em 6em 1.6em;
+}
+
+p {
+  text-align: justify;
+  orphans: 2;
+  widows: 2;
+}
+
+pre {
+  overflow-x: auto;
+}
+
+.titlepage {
+  min-height: 72vh;
+  padding-top: 18vh;
+}
+
+@media (max-width: 600px) {
+  html {
+    font-size: 10.5pt;
+  }
+}

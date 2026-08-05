@@ -1,0 +1,451 @@
+@font-face {
+  font-family: "BookSerif";
+  src: url(fonts/serif-var.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BookSerif";
+  src: url(fonts/serif-var.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BookSerif";
+  src: url(fonts/serif-italic.ttf) format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "BookSerif";
+  src: url(fonts/serif-italic.ttf) format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "BookSans";
+  src: url(fonts/sans-var.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BookSans";
+  src: url(fonts/sans-var.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BookSans";
+  src: url(fonts/sans-italic.ttf) format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "BookSans";
+  src: url(fonts/sans-italic.ttf) format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "BookMono";
+  src: url(fonts/mono-var.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BookMono";
+  src: url(fonts/mono-var.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BookMono";
+  src: url(fonts/mono-italic.ttf) format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "BookMono";
+  src: url(fonts/mono-italic.ttf) format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "BengaliSerif";
+  src: url(fonts/bengali-serif.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BengaliSerif";
+  src: url(fonts/bengali-serif.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BengaliSans";
+  src: url(fonts/bengali-sans.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BengaliSans";
+  src: url(fonts/bengali-sans.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --ink: #2b2622;
+  --muted: #6b6157;
+  --paper: #faf7f2;
+  --accent: #8a4b2f;
+  --code-bg: #f4efe6;
+  --code-border: #ddd3c2;
+  --note: #3e5c76;
+  --warning: #9c4a2f;
+  --tip: #5f6f3c;
+}
+
+html {
+  font-size: 11pt;
+}
+
+body {
+  font-family: "BookSerif", "BengaliSerif", "Source Serif 4", "Noto Serif Bengali", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.7;
+  color: var(--ink);
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+p {
+  margin: 0 0 0.7em 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "BookSans", "BengaliSans", "Source Sans 3", "Noto Sans Bengali", Helvetica, sans-serif;
+  font-weight: 600;
+  color: var(--ink);
+  page-break-before: always;
+  page-break-after: avoid;
+}
+
+h1 {
+  font-size: 14pt;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 0 2em 0;
+}
+
+h2 {
+  font-size: 12pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 0 1.4em 0;
+}
+
+h3 {
+  font-size: 11pt;
+  text-align: left;
+  margin: 1.6em 0 0.6em 0;
+  page-break-before: auto;
+}
+
+h4 {
+  font-size: 10.5pt;
+  text-align: left;
+  margin: 1.2em 0 0.4em 0;
+  page-break-before: auto;
+}
+
+/* ---- title page (HTML/PDF) ---- */
+
+.titlepage {
+  text-align: center;
+  margin-top: 32%;
+  page-break-after: always;
+}
+
+.tp-kicker {
+  font-family: "BookSans", "BengaliSans", "Source Sans 3", "Noto Sans Bengali", sans-serif;
+  font-size: 9pt;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 2.5em;
+}
+
+.tp-title {
+  font-family: "BookSerif", "BengaliSerif", "Source Serif 4", "Noto Serif Bengali", Georgia, serif;
+  font-size: 26pt;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 0.5em 0;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  page-break-before: auto;
+}
+
+.tp-subtitle {
+  font-family: "BookSerif", "BengaliSerif", "Source Serif 4", "Noto Serif Bengali", Georgia, serif;
+  font-style: italic;
+  font-size: 12pt;
+  color: var(--muted);
+  margin-bottom: 2.2em;
+}
+
+.tp-rule {
+  width: 48px;
+  border-top: 2px solid var(--accent);
+  margin: 0 auto 1.6em auto;
+}
+
+.tp-author {
+  font-family: "BookSans", "Source Sans 3", sans-serif;
+  font-size: 12pt;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 3.5em;
+}
+
+.tp-imprint {
+  font-family: "BookSans", "Source Sans 3", sans-serif;
+  font-size: 8pt;
+  color: var(--muted);
+}
+
+/* ---- dedication ---- */
+
+.dedication {
+  text-align: center;
+  font-style: italic;
+  margin-top: 40%;
+  page-break-before: always;
+}
+
+/* ---- copyright ---- */
+
+.copyright {
+  margin-top: 55%;
+  font-size: 9pt;
+  color: var(--muted);
+  text-align: center;
+  page-break-before: always;
+}
+
+/* ---- epigraphs ---- */
+
+.epigraph {
+  margin: 3em 0 3em 0;
+  text-align: right;
+}
+
+.epigraph blockquote {
+  border-left: none;
+  font-style: italic;
+  color: var(--muted);
+  margin: 0;
+  padding: 0;
+}
+
+.epigraph blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- scene break ---- */
+
+hr {
+  border: none;
+  text-align: center;
+  margin: 2.2em 0;
+}
+
+hr::after {
+  content: "✦";
+  font-size: 10pt;
+  color: var(--accent);
+  letter-spacing: 0.6em;
+  padding-left: 0.6em;
+}
+
+/* ---- blockquote ---- */
+
+blockquote {
+  margin: 1.2em 0 1.4em 1.2em;
+  padding-left: 1.1em;
+  border-left: 2px solid var(--accent);
+  color: var(--muted);
+}
+
+/* ---- callouts ---- */
+
+.callout {
+  margin: 1.4em 0;
+  padding: 0.7em 1em 0.7em 1.2em;
+  border-left: 3px solid var(--accent);
+  background: #f6f0e6;
+  page-break-inside: avoid;
+}
+
+.callout > p:last-child {
+  margin-bottom: 0;
+}
+
+.callout strong {
+  font-family: "BookSans", "Source Sans 3", sans-serif;
+  font-size: 0.92em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.callout.note {
+  border-left-color: var(--note);
+  background: #eef2f4;
+}
+
+.callout.warning {
+  border-left-color: var(--warning);
+  background: #f7ede8;
+}
+
+.callout.tip {
+  border-left-color: var(--tip);
+  background: #eff2e9;
+}
+
+/* ---- code ---- */
+
+code {
+  font-family: "BookMono", "JetBrains Mono", monospace;
+  font-size: 0.86em;
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-radius: 3px;
+  padding: 0.05em 0.35em;
+}
+
+pre {
+  font-family: "BookMono", "JetBrains Mono", monospace;
+  font-size: 8.5pt;
+  line-height: 1.5;
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-left: 3px solid var(--accent);
+  border-radius: 3px;
+  padding: 0.8em 1em;
+  margin: 1.2em 0;
+  page-break-inside: avoid;
+}
+
+pre code {
+  font-size: 1em;
+  background: none;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+}
+
+/* ---- tables ---- */
+
+table {
+  border-collapse: collapse;
+  margin: 1.4em auto;
+  font-size: 9.5pt;
+  width: 100%;
+}
+
+th {
+  font-family: "BookSans", "Source Sans 3", sans-serif;
+  font-size: 0.92em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: left;
+  background: #f0e9dd;
+  border-bottom: 1.5px solid var(--accent);
+  padding: 0.45em 0.7em;
+}
+
+td {
+  border-bottom: 1px solid var(--code-border);
+  padding: 0.4em 0.7em;
+  vertical-align: top;
+}
+
+tr {
+  page-break-inside: avoid;
+}
+
+/* ---- definition lists ---- */
+
+dl {
+  margin: 1.2em 0;
+}
+
+dt {
+  font-family: "BookSans", "Source Sans 3", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  margin-top: 0.9em;
+}
+
+dd {
+  margin: 0.2em 0 0 1.4em;
+}
+
+/* ---- table of contents ---- */
+
+nav#TOC {
+  page-break-after: always;
+}
+
+nav#TOC ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav#TOC li {
+  margin: 0.35em 0;
+}
+
+nav#TOC ul ul {
+  padding-left: 1.2em;
+}
+
+nav#TOC a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+nav#TOC a:hover {
+  color: var(--accent);
+}

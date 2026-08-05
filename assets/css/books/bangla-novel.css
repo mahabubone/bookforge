@@ -1,0 +1,32 @@
+body {
+  font-family: "BookSerif", "BengaliSerif", "Source Serif 4", "Noto Serif Bengali", Georgia, serif;
+  line-height: 1.85;
+}
+
+h1,
+h2,
+h3,
+.tp-kicker,
+.tp-title,
+.tp-author,
+nav#TOC,
+.callout strong {
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+h1,
+h2 {
+  font-family: "BookSerif", "BengaliSerif", "Source Serif 4", "Noto Serif Bengali", Georgia, serif;
+  font-weight: 600;
+}
+
+.tp-title {
+  letter-spacing: 0.02em;
+}
+
+@page chapter-page {
+  @top-center {
+    letter-spacing: normal;
+  }
+}

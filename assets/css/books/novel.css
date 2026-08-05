@@ -1,0 +1,64 @@
+body {
+  font-family: "BookSerif", "Source Serif 4", Georgia, serif;
+}
+
+p {
+  text-align: justify;
+  hyphens: auto;
+  text-indent: 1.5em;
+  margin: 0 0 0.5em 0;
+}
+
+h1,
+h2 {
+  font-family: "BookSerif", "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.35em;
+  color: var(--ink);
+}
+
+h1 {
+  font-size: 15pt;
+  margin-top: 30%;
+}
+
+h2 {
+  font-size: 12.5pt;
+  margin-top: 0;
+}
+
+.epigraph {
+  margin-top: 2.5em;
+}
+
+.dedication p {
+  text-indent: 0;
+}
+
+.epigraph p {
+  text-indent: 0;
+}
+
+.epigraph blockquote p:last-child {
+  text-indent: 0;
+}
+
+.titlepage p {
+  text-indent: 0;
+}
+
+h2 + p {
+  text-indent: 0;
+}
+
+.dedication p {
+  text-indent: 0;
+}
+
+.dedication {
+  margin-top: 35%;
+}
+
+h1 + * {
+  text-indent: 0;
+}

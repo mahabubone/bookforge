@@ -1,0 +1,60 @@
+@page {
+  size: 6in 9in;
+  margin: 0.95in 0.85in 0.9in 0.85in;
+
+  @bottom-center {
+    content: counter(page);
+    font-family: "BookSans", "Source Sans 3", sans-serif;
+    font-size: 8pt;
+    color: var(--muted);
+  }
+
+  @top-center {
+    content: none;
+  }
+}
+
+@page chapter-page {
+  @top-center {
+    content: string(chapter);
+    font-family: "BookSans", "Source Sans 3", sans-serif;
+    font-size: 7pt;
+    letter-spacing: 0.15em;
+    color: var(--muted);
+  }
+}
+
+@page :first {
+  @bottom-center {
+    content: none;
+  }
+
+  @top-center {
+    content: none;
+  }
+}
+
+h2 {
+  page: chapter-page;
+  string-set: chapter content();
+}
+
+h2 {
+  page-break-before: always;
+}
+
+p {
+  orphans: 2;
+  widows: 2;
+  hyphens: auto;
+  text-align: justify;
+}
+
+a {
+  color: var(--ink);
+}
+
+.titlepage,
+.titlepage h1 {
+  string-set: chapter "";
+}

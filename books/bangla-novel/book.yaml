@@ -1,0 +1,12 @@
+id: bangla-novel
+title: চাঁদের হাট
+subtitle: লোককথা অবলম্বনে একটি উপন্যাস
+author: এ. এন. লেখক
+lang: bn
+date: ২০২৬
+description: বাংলা নমুনা উপন্যাস — লোককথার ছাঁদে, খণ্ড-পরিচ্ছেদ-এপিগ্রাফ-দৃশ্য-বিভাজনসহ।
+division: part
+tocDepth: 0
+genreLabel: একটি উপন্যাস
+fonts: [assets/fonts/bengali-serif.ttf, assets/fonts/bengali-sans.ttf]
+formats: [html, pdf, epub, docx]

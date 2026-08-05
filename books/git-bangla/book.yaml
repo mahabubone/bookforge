@@ -1,0 +1,13 @@
+id: git-bangla
+title: গিট সহজপাঠ
+subtitle: শুরুর জন্য গিট — ধাপে ধাপে হাতেখড়ি
+author: এ. এন. লেখক
+lang: bn
+date: ২০২৬
+description: বাংলা নমুনা টেকনিক্যাল গাইড — গিট-শেখার হাতেখড়ি, কমান্ড, কলআউট, শব্দকোষসহ।
+division: chapter
+tocDepth: 2
+highlightStyle: tango
+genreLabel: টেকনিক্যাল গাইড
+fonts: [assets/fonts/bengali-serif.ttf, assets/fonts/bengali-sans.ttf]
+formats: [html, pdf, epub, docx]
